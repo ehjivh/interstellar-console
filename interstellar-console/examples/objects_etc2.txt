@@ -1,0 +1,17 @@
+Moon
+Phobos
+Deimos
+Io
+Europa
+Ganymede
+Callisto
+#Mimas
+#Enceladus
+#Tethys
+#Dione
+Rhea
+Titan
+#Iapetus
+Cyg_X1,HD226868
+Sgr_A*,HD316319
+
