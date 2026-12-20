@@ -17,19 +17,23 @@ GUI から操作できます。
 
 ## 対応環境
 
-- Stellarium 24.4 / 25.4
+- Stellarium 24.4 / 25.4（Qt5版）
+- Tcl/Tk 8.6 または 9
 - ホストマシン：Windows 10/11（64-bit）
-- リモートマシン：Windows 10/11、macOS
+- リモートマシン：Windows 10/11、macOS（最大9台）
 
 ## 使い方
 
-1. 対応する Stellarium のバージョンに合わせて、`24.4` または `25.4` のディレクトリ
-   を使用します。
-2. Stellarium をインストールします。
-3. 本リポジトリの ISC ファイルを Stellarium の環境へ配置します。
-4. `isc_gui.exe`、`isc_dome.exe`、または `isc_navigator.exe` を用途に応じて起動します。
+1. Tcl/Tk 8.6 または 9 をインストールします。
+2. Stellarium 24.4 または 25.4（Qt5版）を、「全ユーザー」向けに、
+   既定のインストール先へインストールします。
+3. Stellarium のバージョンに対応する `setup-24.4.exe` または
+   `setup-25.4.exe` を実行します。バージョンの組み合わせを誤ると
+   正常に動作しません。
+4. セットアップでデスクトップに作成される `isc_navigator`、`isc_dome`、
+   `isc_gui` のショートカットから、用途に応じて起動します。
 
-環境ごとの詳細な配置方法や設定は、公式ページの導入手順を確認してください。
+リモートマシンの設定を含む詳細な導入手順は、公式ページを確認してください。
 
 ## ライセンス
 
@@ -46,12 +50,14 @@ Copyright (C) 2025-2026 Misato Observatory
 ## English
 
 Interstellar Console (ISC) is a free, open-source planetarium console / add-on
-for [Stellarium](https://stellarium.org/), developed by Misato Observatory
+for [Stellarium](https://stellarium.org/), developed by the Misato
+Astronomical Observatory
 (Kimino Town, Wakayama, Japan) for its regular live planetarium projections.
 Simply by adding ISC to Stellarium, you can build a digital planetarium system
 for both dome screens (horizontal and tilted) and flat screens.
 
-ISC has been used for the regular live shows at Misato Observatory
+ISC has been used for the regular live shows at the Misato
+Astronomical Observatory
 (8 m dome screen) since February 22, 2025.
 
 ### Official website
@@ -87,18 +93,23 @@ the official website.
 
 ### System requirements
 
-- Stellarium 24.4 / 25.4
+- Stellarium 24.4 / 25.4 (Qt5 build)
+- Tcl/Tk 8.6 or 9
 - Host machine: Windows 10/11 (64-bit)
 - Remote machines: Windows 10/11, macOS (up to 9 machines)
 
 ### Getting started
 
-1. Use the `24.4` or `25.4` directory matching your Stellarium version.
-2. Install Stellarium.
-3. Install the ISC files into your Stellarium environment
-   (see the setup instructions on the official website).
-4. Launch `isc_gui.exe`, `isc_dome.exe`, or `isc_navigator.exe`
-   depending on your use.
+1. Install Tcl/Tk 8.6 or 9.
+2. Install Stellarium 24.4 or 25.4 (Qt5 build) for all users, keeping
+   the default installation location.
+3. Run `setup-24.4.exe` or `setup-25.4.exe`, matching your Stellarium
+   version. An incorrect combination will not work properly.
+4. Launch ISC from the `isc_navigator`, `isc_dome`, or `isc_gui`
+   shortcut created on the desktop by the setup, depending on your use.
+
+For remote-machine setup and full installation instructions, see the
+official website.
 
 ### License
 
